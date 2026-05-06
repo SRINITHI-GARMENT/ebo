@@ -1,0 +1,20 @@
+{% extends "layout.html" %}
+{% block content %}
+
+<h2>Product Report</h2>
+
+<table>
+<tr><th>Product</th><th>Base</th><th>Actual</th><th>Required</th></tr>
+
+{% for row in data %}
+<tr>
+<td>{{row.product}}</td>
+<td>{{row.base_qty}}</td>
+<td>{{row.actual_qty}}</td>
+<td>{{row.required}}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+{% endblock %}

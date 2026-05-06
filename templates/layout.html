@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+<div class="sidebar">
+<h2>Stock Manager</h2>
+<a href="/">Dashboard</a>
+<a href="/base">Base Stock</a>
+<a href="/ebo">EBO Report</a>
+<a href="/product">Product Report</a>
+<a href="/excess">Excess Stock</a>
+</div>
+
+<div class="main">
+{% block content %}{% endblock %}
+</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+{% extends "layout.html" %}
+{% block content %}
+
+<h2>Base Stock</h2>
+
+<form action="/upload-base" method="post" enctype="multipart/form-data">
+<input type="file" name="file">
+<button>Upload Base</button>
+</form>
+
+<table>
+<tr><th>EBO</th><th>Product</th><th>Color</th><th>Size</th><th>Base</th></tr>
+
+{% for row in data %}
+<tr>
+<td>{{row.ebo}}</td>
+<td>{{row.product}}</td>
+<td>{{row.color}}</td>
+<td>{{row.size}}</td>
+<td>{{row.base_qty}}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+{% endblock %}

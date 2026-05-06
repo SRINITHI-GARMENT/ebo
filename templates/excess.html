@@ -1,0 +1,19 @@
+{% extends "layout.html" %}
+{% block content %}
+
+<h2>Excess Stock</h2>
+
+<table>
+<tr><th>EBO</th><th>Product</th><th>Excess</th></tr>
+
+{% for row in data %}
+<tr>
+<td>{{row.ebo}}</td>
+<td>{{row.product}}</td>
+<td style="color:blue">{{row.excess_qty}}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+{% endblock %}
